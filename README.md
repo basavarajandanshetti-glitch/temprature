@@ -11,3 +11,6 @@ else:
 print(f"Temperature: {temp_celsius}°C")
 print(f"Status: {status}")
 
+temp fahrenheit = (temp_celsius * 9/5) + 32
+print(f"Temperature in °F: {temp_fahrenheit}°F")
+
